@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fleet Record</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Excavator guidance systems: fleet & inventory.">
+<meta name="theme-color" content="#1E232A">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fleet Record">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fleet Record">
+<meta property="og:title" content="Fleet Record">
+<meta property="og:description" content="Excavator guidance systems: fleet & inventory.">
+<meta property="og:url" content="https://picklejuice-chaim.github.io/fleet-manager-/">
+<meta property="og:image" content="https://picklejuice-chaim.github.io/fleet-manager-/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://picklejuice-chaim.github.io/fleet-manager-/og-image.png">
+<script>
+  var APP = "https://script.google.com/macros/s/AKfycbzQM2ZUp1mXpz72KJgIhHyUh8K_KwR2bgjyLIo_mIUx5tRqDxT3DpQeYaFC3APpUlL5Jw/exec";
+  // Opened from a home-screen icon: go straight into the app.
+  var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || window.navigator.standalone === true;
+  if (standalone || /[?&]launch=1/.test(location.search)) { location.replace(APP); }
+</script>
+<style>
+  :root { --bg:#14171B; --panel:#1E232A; --line:#2D343C; --ink:#F2F4F6; --ink2:#9AA4AE; --amber:#F6A623; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:linear-gradient(160deg,#20262D,var(--bg)); color:var(--ink); min-height:100%;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif; }
+  body { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:32px 16px; }
+  main { width:100%; max-width:420px; text-align:center; }
+  .icon { width:112px; height:112px; border-radius:26px; box-shadow:0 18px 40px rgba(0,0,0,.45); }
+  h1 { font-size:34px; margin:22px 0 6px; letter-spacing:-.5px; }
+  .sub { color:var(--ink2); font-size:15px; margin:0 0 28px; }
+  .open { display:block; background:var(--amber); color:#1A1D21; text-decoration:none; font-weight:700; font-size:18px;
+    padding:16px; border-radius:14px; box-shadow:0 8px 22px rgba(246,166,35,.25); }
+  .open:active { transform:translateY(1px); }
+  .tip { margin-top:28px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 18px;
+    text-align:left; font-size:14px; line-height:1.5; color:var(--ink2); }
+  .tip b { color:var(--ink); }
+  .tip h2 { font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink2); margin:0 0 8px; font-weight:600; }
+  .note { margin-top:18px; font-size:12px; color:#6B757F; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon-512.png" alt="Fleet Record">
+  <h1>Fleet Record</h1>
+  <p class="sub">Excavator guidance systems · fleet &amp; inventory</p>
+  <a class="open" id="open" href="#">Open Fleet Record</a>
+  <div class="tip" id="tip"></div>
+  <div class="note">Sign in with your company Google account when asked.</div>
+</main>
+<script>
+  document.getElementById("open").href = APP;
+  var ua = navigator.userAgent || "", tip = document.getElementById("tip");
+  if (/iPhone|iPad|iPod/.test(ua)) {
+    tip.innerHTML = "<h2>Put it on your home screen</h2>In <b>Safari</b>, tap the <b>Share</b> button (square with an arrow), then <b>Add to Home Screen</b>. The FR icon opens the app directly.";
+  } else if (/Android/.test(ua)) {
+    tip.innerHTML = "<h2>Put it on your home screen</h2>In <b>Chrome</b>, tap the <b>⋮</b> menu, then <b>Add to Home screen</b> (or <b>Install app</b>). The FR icon opens the app directly.";
+  } else {
+    tip.innerHTML = "<h2>Put it on your desktop</h2>In <b>Chrome</b> or <b>Edge</b>: click the <b>install</b> icon at the right end of the address bar (or <b>⋮ → Cast, save and share → Install page as app</b>). Fleet Record then gets its own window and FR icon.";
+  }
+</script>
+</body>
+</html>
